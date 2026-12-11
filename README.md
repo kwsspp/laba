@@ -21,4 +21,6 @@
 * **`11_debug`** — методология поиска и устранения ошибок (багов) с использованием отладчиков.
 
 
-<img width="736" height="736" alt="faa556b22199281f04f5501db73a4387" src="https://github.com/user-attachments/assets/bbb3a31a-db58-4b48-931f-f75032b2fa82" />
+<img width="300" height="300" alt="faa556b22199281f04f5501db73a4387" src="https://github.com/user-attachments/assets/bbb3a31a-db58-4b48-931f-f75032b2fa82" />
+<img width="300" height="300" alt="f959c6070f7c7490479f53e32beb5994" src="https://github.com/user-attachments/assets/08862e7b-6334-4ba5-8a66-564c39100878" />
+
